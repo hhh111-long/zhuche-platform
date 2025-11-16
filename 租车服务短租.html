@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./CSS/header.css">
+    <style>
+       
+        .main {
+            display: flex;
+            justify-content: center;
+            width: 100%;
+            margin-top: 110px;
+        }
+        .leftcontent {
+            width: 400px;
+            height: 1000px;
+            background-image: linear-gradient(120deg, #84fab0 0%, #8fd3f4 100%);
+            border-radius: 10px;
+            margin-right: 20px;
+        }
+        .rightcontent {
+            width: 800px;
+            background-image: linear-gradient(120deg, #84fab0 0%, #8fd3f4 100%);
+        }
+        .title {
+            display: flex;
+            background: #fff;
+             margin: 10px;
+            border-radius: 10px;
+            padding: 0 20px;
+            height: 56px;
+            position: relative;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .ad {
+            height: 170px;
+            font-size: 16px;
+            background: url(./img/个性车.jpg) no-repeat;
+            background-size: cover;
+            background-position: 0 50%;
+            margin-bottom: 16px;
+            margin-left: 10px;
+            border-radius: 10px;
+            color: #fff;
+        }
+        .caritem {
+            display: flex;
+            width: 680px;
+            height: 180px;
+            justify-content: space-between;
+            background-color: #fff;
+            margin-left: 10px;
+            margin-bottom: 16px;
+            border-radius: 10px;
+        }
+        .caritem img {
+            width: 190px;
+            height: 150px;
+            border-radius: 6px;
+            margin-right: 10px;
+        }
+        .caritem .data {
+            width: 450px;
+            height: 150px;
+            position: relative;
+        }
+        .data .info {
+            font-size: 12px;
+            color: rgba(60,60,90,.6);
+            margin-bottom: 2px;
+        }
+        
+        .disc {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+        .disc .dis {
+            background-color: rgba(44,155,142,.05);
+            border-radius: 50px;
+            margin-bottom: 4px;
+            padding: 2px 4px;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            overflow: hidden;
+            max-width: 340px;
+            font-size: 12px;
+            color: #2c9b8e;
+        }
+        .price {
+            position: absolute;
+            top: 4px;
+            right: 4px;
+            font-size: 22px;
+        }
+        .booking {
+            width: 88px;
+            height: 32px;
+            border-radius: 14px;
+            background-color: #2c9b8e;
+            color: #fff;
+            position: absolute;
+            bottom: 0px;
+            right: 0px;
+        }
+
+        /* 设计左半部分 */
+        .leftcontent span {
+            display: inline-block;
+            background-color: #2c9b8e;
+            width: 70px;
+            height: 40px;
+            text-align: center;
+            line-height: 40px;
+            border: 2px solid rgb(113, 112, 112);
+            border-radius: 20px;
+            margin-bottom: 4px;
+        }
+        .question {
+            width: 320px;
+            height: 408px;
+            margin: 10px auto;
+        }
+        .q {
+            font-weight: 4px;
+        }
+        .q,.an {
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <div class="navbox">
+            <div class="left"></div>
+            <ul class="right">
+                <li><a href="./html1.html">首页</a></li>
+                <li class="xialabox">
+                    <a href="./长租服务.html">租车服务</a>
+                    <div class="xiala">
+                        <a href="./长租服务.html">长租</a>
+                        <a href="./租车服务短租.html">短租</a>
+                        <a href="./个性服务.html">个性车</a>
+                        <a href="./企业服务.html">企业租车</a>
+                    </div>
+                </li>
+                <li><a href="./gonggao.html">公告</a></li>
+                <li><a href="./zhuce-denglu.html">注册/登录</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="main">
+        <div class="leftcontent">
+            <h3>株洲租车筛选</h3>
+            <p>热租城市</p>
+            <div class="city">
+                <span>北京</span>
+                <span>上海</span>
+                <span>株洲</span>
+                <span>成都</span>
+                <span>广州</span>
+                <span>重庆</span>
+                <span>大连</span>
+            </div>
+            <p>热门品牌</p>
+            <div class="hot">
+                <span class="hotbrand">宝马</span>
+                <span class="hotbrand">保时捷</span>
+                <span class="hotbrand">奔驰</span>
+                <span class="hotbrand">大众</span>
+                <span class="hotbrand">小鹏汽车</span>
+            </div>
+            <div class="question">
+                <h2>租车常见问题</h2>
+                <p class="q">问：北京租车平台哪个好</p>
+                <p class="an">凹凸租车作为国内知名的新兴租车平台，提供了全新的租车体验，以共享模式将线上与线下的租车服务完美融合。以下是推荐凹凸租车的原因： 丰富的车型选择：凹凸租车拥有从经济型到豪华型，从轿车到SUV，从MPV到跑车等各类车型，能满足不同消费者的个性需求。无论您是希望驾驶经济实惠的日常用车，还是希望体验豪华舒适的商务用车，凹凸租车都能为您提供合适的选择。 便捷的预订和取还车流程：凹凸租车提供了在线预订平台，您只需通过手机或电脑就能完成预订。在预订时，您可以自由选择取车时间和地点，还车也同样简单，只需将车开回取车地点，通过手机应用上传还车照片，即可完成还车。 高品质的服务：凹凸租车重视每一位消费者的需求。他们提供24小时的客户服务，无论您遇到任何问题，都可以得到及时解决。他们的车辆都经过严格的专业检查，确保每一辆车都处于最佳状态。此外，凹凸租车还提供包括全保险、免费WiFi、道路救援等在内的全方位服务。 性价比高的价格：凹凸租车的价格相对其他传统租车平台更具有竞争力。他们通过优化供应链、提高运营效率等方式，为消费者提供更实惠的价格。同时，他们的会员体系也提供更多的优惠和特权。 广泛的覆盖范围：凹凸租车的服务覆盖了全国主要的大中城市，无论您身处何地，都可以享受到他们的服务。特别在北京，凹凸租车的服务点遍布各区，无论是机场接送，还是市内用车，都能为您提供便捷的服务。 综上所述，凹凸租车以其独特的优势，成为了北京地区值得推荐的租车平台之一。他们以卓越的服务、丰富的车型选择、便捷的预订和取还车流程以及性价比高的价格，赢得了消费者的认可和信赖。</p>
+                <p class="q">问：上海租车平台哪个好</p>
+                <p class="an">上海租车平台哪个好，凹凸租车作为国内知名的新兴租车平台，提供了全新的租车体验，以共享模式将线上与线下的租车服务完美融合。以下是推荐凹凸租车的原因： 丰富的车型选择：凹凸租车拥有从经济型到豪华型，从轿车到SUV，从MPV到跑车等各类车型，能满足不同消费者的个性需求。 便捷的预订和取还车流程：通过凹凸租车的手机应用或网站平台，您可以轻松选择需要的车型、日期、时间等细节，然后在线支付。完成预订后，只需按照约定时间到指定的取车 地点，用手机应用扫描车辆上的二维码，即可完成取车。还车也同样简单，只需将车开回取车地点，通过手机应用上传还车照片，即可完成还车。 高品质的服务：凹凸租车重视每一位消费者的需求。他们提供24小时的客户服务，无论您遇到任何问题，都可以得到及时解决。他们的车辆都经过严格的专业检查，确保每一辆车都处于最佳状态。此外，凹凸租车还提供包括全保险、免费WiFi、道路救援等在内的全方位服务。 性价比高的价格：凹凸租车的价格相对其他传统租车平台更具有竞争力。他们通过优化供应链、提高运营效率等方式，为消费者提供更实惠的价格。同时，他们的会员体系也提供更多的优惠和特权。 广泛的覆盖范围：凹凸租车的服务覆盖了全国主要的大中城市，无论您身处何地，都可以享受到他们的服务。 综上所述，凹凸租车以其独特的优势，成为了上海地区值得推荐的租车平台之一。他们以卓越的服务、丰富的车型选择、便捷的预订和取还车流程以及性价比高的价格，赢得了消费者的认可和信赖。</p>
+                <p class="q">问：个人租车平台哪个正规？</p>
+                <p class="an">个人租车平台正规的话，由于公司出差的缘故，经常在外租车，凹凸租车比较方便价格也实惠，各大城市都有。</p>
+                <p class="q">问：个人租车公司哪个好？</p>
+                <p class="an">个人租车公司顶尖的就那么几个，凹凸租车比较是实惠，再者就是车子都是经过检测的，用的放</p>
+
+            </div>
+        </div>
+
+
+        <div class="rightcontent">
+            <div class="title">
+                <h2>株洲租车价格及评价</h2>
+                <div class="titleright">
+                    <a href="./html1.html">首页</a>
+                    <span>-</span>
+                    <a href="./租车服务短租.html">短租</a>
+                </div>
+            </div>
+            <div class="ad">
+                <h2>租好车，想租车，就来此处，带你畅想世界</h2>
+            </div>
+            <div class="carlist">
+                <div class="caritem">
+                    <img src="" alt="">
+                    <div class="data">
+                        <p> 欧拉 好猫 电动车</p>
+                        <p class="info">沪A****31 | 自动挡 |电动 | 5分</p>
+                        <div class="disc">
+                            <div class="dis">日常代步超级好用，租了几天使用感受很好</div>
+                            <div class="dis">这个车都有，凹凸平台还是不错的，车型多，还免押了，租了两天带女朋友出去玩。</div>
+                        </div>
+                        <div class="price">118/天</div>
+                        <button class="booking"><a href="./zhuce-denglu.html">立即预定</a></button>
+                    </div>
+                </div>
+                <div class="caritem">
+                    <img src="" alt="">
+                    <div class="data">
+                        <p> 欧拉 好猫 电动车</p>
+                        <p class="info">沪A****31 | 自动挡 |电动 | 5分</p>
+                        <div class="disc">
+                            <div class="dis">日常代步超级好用，租了几天使用感受很好</div>
+                            <div class="dis">这个车都有，凹凸平台还是不错的，车型多，还免押了，租了两天带女朋友出去玩。</div>
+                        </div>
+                        <div class="price">118/天</div>
+                        <button class="booking"><a href="./zhuce-denglu.html">立即预定</a></button>
+                    </div>
+                </div>
+                <div class="caritem">
+                    <img src="" alt="">
+                    <div class="data">
+                        <p> 欧拉 好猫 电动车</p>
+                        <p class="info">沪A****31 | 自动挡 |电动 | 5分</p>
+                        <div class="disc">
+                            <div class="dis">日常代步超级好用，租了几天使用感受很好</div>
+                            <div class="dis">这个车都有，凹凸平台还是不错的，车型多，还免押了，租了两天带女朋友出去玩。</div>
+                        </div>
+                        <div class="price">118/天</div>
+                        <button class="booking"><a href="./zhuce-denglu.html">立即预定</a></button>
+                    </div>
+                </div>
+                <div class="caritem">
+                    <img src="" alt="">
+                    <div class="data">
+                        <p> 欧拉 好猫 电动车</p>
+                        <p class="info">沪A****31 | 自动挡 |电动 | 5分</p>
+                        <div class="disc">
+                            <div class="dis">日常代步超级好用，租了几天使用感受很好</div>
+                            <div class="dis">这个车都有，凹凸平台还是不错的，车型多，还免押了，租了两天带女朋友出去玩。</div>
+                        </div>
+                        <div class="price">118/天</div>
+                        <button class="booking"><a href="./zhuce-denglu.html">立即预定</a></button>
+                    </div>
+                </div>
+                <div class="caritem">
+                    <img src="" alt="">
+                    <div class="data">
+                        <p> 欧拉 好猫 电动车</p>
+                        <p class="info">沪A****31 | 自动挡 |电动 | 5分</p>
+                        <div class="disc">
+                            <div class="dis">日常代步超级好用，租了几天使用感受很好</div>
+                            <div class="dis">这个车都有，凹凸平台还是不错的，车型多，还免押了，租了两天带女朋友出去玩。</div>
+                        </div>
+                        <div class="price">118/天</div>
+                        <button class="booking"><a href="./zhuce-denglu.html">立即预定</a></button>
+                    </div>
+                </div>
+                <div class="caritem">
+                    <img src="" alt="">
+                    <div class="data">
+                        <p> 欧拉 好猫 电动车</p>
+                        <p class="info">沪A****31 | 自动挡 |电动 | 5分</p>
+                        <div class="disc">
+                            <div class="dis">日常代步超级好用，租了几天使用感受很好</div>
+                            <div class="dis">这个车都有，凹凸平台还是不错的，车型多，还免押了，租了两天带女朋友出去玩。</div>
+                        </div>
+                        <div class="price">118/天</div>
+                        <button class="booking"><a href="./zhuce-denglu.html">立即预定</a></button>
+                    </div>
+                </div>
+                <div class="caritem">
+                    <img src="" alt="">
+                    <div class="data">
+                        <p> 欧拉 好猫 电动车</p>
+                        <p class="info">沪A****31 | 自动挡 |电动 | 5分</p>
+                        <div class="disc">
+                            <div class="dis">日常代步超级好用，租了几天使用感受很好</div>
+                            <div class="dis">这个车都有，凹凸平台还是不错的，车型多，还免押了，租了两天带女朋友出去玩。</div>
+                        </div>
+                        <div class="price">118/天</div>
+                        <button class="booking"><a href="./zhuce-denglu.html">立即预定</a></button>
+                    </div>
+                </div>
+                <div class="caritem">
+                    <img src="" alt="">
+                    <div class="data">
+                        <p> 欧拉 好猫 电动车</p>
+                        <p class="info">沪A****31 | 自动挡 |电动 | 5分</p>
+                        <div class="disc">
+                            <div class="dis">日常代步超级好用，租了几天使用感受很好</div>
+                            <div class="dis">这个车都有，凹凸平台还是不错的，车型多，还免押了，租了两天带女朋友出去玩。</div>
+                        </div>
+                        <div class="price">118/天</div>
+                        <button class="booking"><a href="./zhuce-denglu.html">立即预定</a></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+<script src="./js/duanju.js"></script>
+</body>
+</html>

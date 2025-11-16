@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./CSS/header.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        .pic {
+            background-image: url(./img/个性车.jpg);
+            width: 100%;
+            height: 500px;
+            margin-top: 111px;
+        }
+        .pic .title {
+            position: absolute;
+            top: 205px;
+            left: 185px;
+            font-size: 36px;
+            color: #fff;
+            font-weight: 600;
+        }
+        .main {
+            width: 100%;
+            margin-top: 50px;
+        }
+        .split {
+            background-color: rgb(150, 255, 127);
+            width: 25px;
+            height: 4px;
+            border-radius: 0;
+            margin: 0 auto;
+        }
+        .carlist {
+            width: 1024px;
+            display: flex;
+            justify-content: space-around;
+            margin: 10px auto;
+        }
+        .cartypes {
+            width: 330px;
+            height: 430px;
+            border-radius: 6px;
+            list-style-type: none;
+        }
+        .cartypes img {
+            width: 330px;
+            height: 330px;
+        }
+        .footer {
+            width: 100%;
+            margin-top: 50px;
+        }
+        .carchoose {
+            width: 1024px;
+            margin: 0 auto;
+            height: 50px;
+            line-height: 30px;
+            border-radius: 4px;
+            border: 1px solid #f2f2f2;
+            display: flex;
+            justify-content: space-around;
+        }
+        .carchoose-title {
+            text-align: center;
+            line-height: 50px;
+            width: 84px;
+        }
+        .brand-button {
+            border: none;
+            border-radius: 6px;
+            background-color: #fff;
+            text-align: center;
+            width: 84px;
+            cursor: pointer;
+        }
+        .brand-button:hover {
+            text-decoration: underline;
+            text-decoration-color: greenyellow;
+            text-decoration-thickness: 4px;
+        }
+        .richcarlist {
+            width: 1025px;
+            margin: 20px auto;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+        .richcar {
+            width: 224px;
+            height: 300px;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+        .richcar img {
+            width: 244px;
+            height: 172px;
+        }
+        .richcar a {
+            text-decoration: none;
+            color: black;
+        }
+
+
+    </style>
+</head>
+<body>
+
+    <div class="nav">
+        <div class="navbox">
+            <div class="left"></div>
+            <ul class="right">
+                <li><a href="./html1.html">首页</a></li>
+                <li class="xialabox">
+                    <a href="./长租服务.html">租车服务</a>
+                    <div class="xiala">
+                        <a href="./长租服务.html">长租</a>
+                        <a href="./租车服务短租.html">短租</a>
+                        <a href="./个性服务.html">个性车</a>
+                        <a href="./企业服务.html">企业租车</a>
+                    </div>
+                </li>
+                <li><a href="./gonggao.html">公告</a></li>
+                <li><a href="./zhuce-denglu.html">注册/登录</a></li>
+            </ul>
+        </div>
+    </div>
+
+
+
+    <div class="pic">
+        <div class="title">
+        <p>凹凸显个性车</p>
+        <p>提供超过百款个性豪车服务</p>
+        </div>
+    </div>
+    <div class="main">
+        <div class="split"></div>
+        <ul class="carlist">
+            <li class="cartypes">
+                <div class="cartypesimg">
+                    <img src="./img/1.648b924f.jpg" alt="豪华车租赁">
+                    <span>豪华车租赁</span>
+                </div>
+                <h4 >自驾出行</h4>
+                <p>让你享受不同豪车自驾体验，</p>
+                <p>享受来自超跑的自由驾驶乐趣</p>
+            </li>
+            <li class="cartypes">
+                <div class="cartypesimg">
+                    <img src="./img/2.6f36551b.jpg" alt="高端商务车租赁">
+                    <span>高端商务车租赁</span>
+                </div>
+                <h4>商务接驾</h4>
+                <p>高端豪华车型满足你高端接待需求，</p>
+                <p>助您成功更近一步。</p>
+            </li>
+            <li class="cartypes">
+                <div class="cartypesimg">
+                    <img src="./img/3.cf98980a.jpg" alt="高端婚车租赁">
+                    <span>高端婚车租赁</span>
+                </div>
+                <h4>豪华婚车</h4>
+                <p>提供高端婚庆用车，</p>
+                <p>满足您高端奢华婚礼定制需求。</p>
+            </li>
+        </ul>
+    </div>
+    <div class="footer">
+        <div class="split"></div>
+        <h2 style="text-align: center; margin-top: 8px;">定制你的个性豪车</h2>
+        <div class="carchoose">
+            <span class="carchoose-title">品牌</span>
+            <button class="brand-button brand-button-active">不限</button>
+            <button class="brand-button">宾利</button>
+            <button class="brand-button">Smart</button>
+            <button class="brand-button">小鹏汽车</button>
+            <button class="brand-button">领克</button>
+            <button class="brand-button">兰博基尼</button>
+            <button class="brand-button">大众</button>
+            <button class="brand-button">奔驰</button>
+            <button class="brand-button">保时捷</button>
+            <button class="all-button brand-button">全部</button>
+        </div>
+        <div class="richcarlist">
+            <div class="richcar">
+                <a href="./fukuan.html">
+                    <img src="./img/foot1.jpg" alt="奥迪 RS5(进口) 2.9T 自动挡">
+                </a>
+                <div class="content">
+                    <h3 class="title">
+                        <a href="#">奥迪 RS5(进口) 2.9T 自动挡</a>
+                    </h3>
+                    <p class="desc"> <span>5.0分</span></p>
+                    <p class="price"><span>1116</span>元/天</p>
+                </div>
+            </div>
+            <div class="richcar">
+                <a href="./fukuan.html">
+                    <img src="./img/foot2.jpg" alt="奥迪 RS5(进口) 2.9T 自动挡">
+                </a>
+                <div class="content">
+                    <h3 class="title">
+                        <a href="/duanzu/96579299">奥迪 RS5(进口) 2.9T 自动挡</a>
+                    </h3>
+                    <p class="desc"> <span>5.0分</span></p>
+                    <p class="price"><span>1116</span>元/天</p>
+                </div>
+            </div>
+            <div class="richcar">
+                <a href="./fukuan.html">
+                    <img src="./img/foot3.jpg" alt="奥迪 RS5(进口) 2.9T 自动挡">
+                </a>
+                <div class="content">
+                    <h3 class="title">
+                        <a href="/duanzu/96579299">奥迪 RS5(进口) 2.9T 自动挡</a>
+                    </h3>
+                    <p class="desc"> <span>5.0分</span></p>
+                    <p class="price"><span>1116</span>元/天</p>
+                </div>
+            </div>
+            <div class="richcar">
+                <a href="./fukuan.html">
+                    <img src="./img/foot4.jpg" alt="奥迪 RS5(进口) 2.9T 自动挡">
+                </a>
+                <div class="content">
+                    <h3 class="title">
+                        <a href="/duanzu/96579299">奥迪 RS5(进口) 2.9T 自动挡</a>
+                    </h3>
+                    <p class="desc"> <span>5.0分</span></p>
+                    <p class="price"><span>1116</span>元/天</p>
+                </div>
+            </div>
+            <div class="richcar">
+                <a href="./fukuan.html">
+                    <img src="./img/foot5.jpg" alt="奥迪 RS5(进口) 2.9T 自动挡">
+                </a>
+                <div class="content">
+                    <h3 class="title">
+                        <a href="/duanzu/96579299">奥迪 RS5(进口) 2.9T 自动挡</a>
+                    </h3>
+                    <p class="desc"> <span>5.0分</span></p>
+                    <p class="price"><span>1116</span>元/天</p>
+                </div>
+            </div>
+            <div class="richcar">
+                <a href="./fukuan.html">
+                    <img src="./img/foot6.jpg" alt="奥迪 RS5(进口) 2.9T 自动挡">
+                </a>
+                <div class="content">
+                    <h3 class="title">
+                        <a href="/duanzu/96579299">奥迪 RS5(进口) 2.9T 自动挡</a>
+                    </h3>
+                    <p class="desc"> <span>5.0分</span></p>
+                    <p class="price"><span>1116</span>元/天</p>
+                </div>
+            </div>
+            <div class="richcar">
+                <a href="./fukuan.html">
+                    <img src="./img/foot7.jpg" alt="奥迪 RS5(进口) 2.9T 自动挡">
+                </a>
+                <div class="content">
+                    <h3 class="title">
+                        <a href="/duanzu/96579299">奥迪 RS5(进口) 2.9T 自动挡</a>
+                    </h3>
+                    <p class="desc"> <span>5.0分</span></p>
+                    <p class="price"><span>1116</span>元/天</p>
+                </div>
+            </div>
+            <div class="richcar">
+                <a href="./fukuan.html">
+                    <img src="./img/foot8.jpg" alt="奥迪 RS5(进口) 2.9T 自动挡">
+                </a>
+                <div class="content">
+                    <h3 class="title">
+                        <a href="/duanzu/96579299">奥迪 RS5(进口) 2.9T 自动挡</a>
+                    </h3>
+                    <p class="desc"> <span>5.0分</span></p>
+                    <p class="price"><span>1116</span>元/天</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="./js/gengxing.js"></script>
+</body>
+</html>

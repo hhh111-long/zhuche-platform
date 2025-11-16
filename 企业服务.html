@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./CSS/header.css">
+    <style>
+      .company-rent-header {
+            display: flex;
+            justify-content: space-around;
+            margin: 10px auto;
+        }
+        .company-rent-header li {
+            list-style-type: none;
+            background-repeat: no-repeat;
+            background-size: 50px auto;
+            background-position-x: center;
+            width: 140px;
+            height: 160px;
+            text-align: center;
+            padding: 40px;
+        }
+        .company-rent-header li:nth-child(1) {
+            background-image: url(./img/下载.gif);
+        }
+        .company-rent-header li:nth-child(2) {
+            background-image: url(./img/下载\ \(1\).gif);
+        }
+        .company-rent-header li:nth-child(3) {
+            background-image: url(./img/下载\ \(2\).gif);
+        }
+        .company-rent-header li:nth-child(4) {
+            background-image: url(./img/下载\ \(3\).gif);
+        }
+        .company-rent-header li:nth-child(5) {
+            background-image: url(./img/下载\ \(4\).gif);
+        }
+
+        .inform {
+            width: 100%;
+            height: 500px;
+        }
+        h5 {
+            text-align: center;
+        }
+        .inform input,select {
+            display: block;
+            width: 600px;
+            height: 60px;
+            background-color: rgb(255, 255, 255,.5);
+            border-radius: 6px;
+            margin: 10px auto;
+            font-size: 16px;
+            font-family: "宋体";
+        }
+        button {
+                    cursor: pointer;
+                    display: block;
+                    width: 264px;
+                    height: 60px;
+                    margin: 0 auto;
+                    background-color: #00bc6a;
+                    font-size: 16px;
+                    color: #fff;
+                    font-size: 20px;
+                    font-family: "黑体";
+                    transition: all .3s;
+        }
+        button:hover {
+            transform: scale(1.1);
+        }
+
+        .scenes {
+            width: 100%;
+        }
+        h3,h2,h1 {
+            text-align: center;
+        }
+        .list {
+            display: flex;
+            width: 1000px;
+            margin: 10px auto;
+            justify-content: space-around;
+        }
+        .item {
+            width: 245px;
+            height: 400px;
+            background-repeat: no-repeat;
+            background-size: cover;
+            border-radius: 6px;
+        }
+        .list .item:nth-child(1) {
+            background-image: url(./img/qi.jpg);
+        }
+        .list .item:nth-child(2) {
+            background-image: url(./img/qi2.jpg);
+        }
+        .list .item:nth-child(3) {
+            background-image: url(./img/qi3.jpg);
+        }
+        .list .item:nth-child(4) {
+            background-image: url(./img/qi4.jpg);
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <div class="navbox">
+            <div class="left"></div>
+            <ul class="right">
+                <li><a href="./html1.html">首页</a></li>
+                <li class="xialabox">
+                    <a href="./长租服务.html">租车服务</a>
+                    <div class="xiala">
+                        <a href="./长租服务.html">长租</a>
+                        <a href="./租车服务短租.html">短租</a>
+                        <a href="./个性服务.html">个性车</a>
+                        <a href="./企业服务.html">企业租车</a>
+                    </div>
+                </li>
+                <li><a href="./gonggao.html">公告</a></li>
+                <li><a href="./zhuce-denglu.html">注册/登录</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <h1 style="margin-top: 111px;">企业租车解决方案</h1>
+    <ul class="company-rent-header">
+        <li>
+            <h2>管家服务</h2>
+            <p>全国3000+车管家<br>行政级服务标准</p>
+        </li>
+        <li>
+            <h2>牌照资源</h2>
+            <p>限牌城市<br>丰富的牌照储备</p>
+        </li>
+        <li>
+            <h2>优质车源</h2>
+            <p>绿色共享优势<br>价格低于市场10%以上</p>
+        </li>
+        <li>
+            <h2>定制方案</h2>
+            <p>时租/日租/月租/年租<br>用车场景全覆盖</p>
+        </li>
+        <li>
+            <h2>高效管理</h2>
+            <p>“企业云”后台<br>精准调度，集中管理</p>
+        </li>
+    </ul>
+
+    <div class="box2">
+        <h2>你想租什么类型的车呢</h2>
+        <hr  size="4" color="green" style="width: 16px; margin: 12px auto;">
+        <h5>请留下联系方式，我们会尽快联系您，提供专人管家服务</h5>
+        <div class="inform">
+            <input type="text" name="" id="" placeholder="姓名">
+            <input type="text" name="" id="" placeholder="号码">
+            <input type="text" name="" id="" placeholder="用车城市">
+            <select name="" id="">
+                <option value="">经济型</option>
+                <option value="">舒适性</option>
+                <option value="">SUV</option>
+                <option value="">MPV</option>
+                <option value="">豪华型</option>
+            </select>
+            <button>提交申请</button>
+        </div>
+    </div>
+
+
+   
+         
+     
+    <div class="scenes">
+        <div class="title">
+            <h3>覆盖企业用车主要场景</h3>
+        </div>
+        <div class="list">
+            <div class="item">
+                <h4>企业短租</h4>
+                <p>万款车型 APP自主下单</p>
+            </div>
+            <div class="item">
+                <h4>企业长租</h4>
+                <p>30天起特惠套餐<br>专人服务 定向寻找目标车型</p>
+            </div>
+            <div class="item">
+                <h4>商务自驾</h4>
+                <p>特色商务车型套餐</p>
+            </div>
+            <div class="item">
+                <h4>会务会议</h4>
+                <p>可选代驾模式</p>
+            </div>
+        </div>
+    </div>
+    <div class="panter"></div>
+</body>
+</html>

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./CSS/header.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        .content {
+            margin: 111px auto;
+            display: flex;
+            width: 1200px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .carlist {
+            width: 244px;
+            height: 300px;
+            background-color: rgb(43, 255, 0);
+            margin: 10px 6px;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .carlist a {
+            display: block;
+            width: 244px;
+        }
+        .carlist img {
+            width: 244px;
+            height: 172px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            transition: all .4s;
+            overflow: hidden;
+        }
+        .carlist img:hover {
+            transform: scale(1.2);
+        }
+        .carlist a:hover {
+            color: aqua;
+        }
+        .footer ul {
+            display: flex;
+            justify-content: center;
+            list-style-type: none;
+            width: 264px;
+            margin: 10px auto;
+        }
+        .footer li {
+            width: 40px;
+            height: 40px;
+            border: 1px solid black;
+            border-radius: 2px;
+            text-align: center;
+            line-height: 40px;
+            margin-left: -1px;
+        }
+        .carlist a {
+            text-decoration: none;
+            color: black;
+        }
+        .foot:hover {
+            background-color: rgb(127, 255, 170);
+        }
+        .foot:first-child {
+            margin-right: 10px;
+        }
+        .foot:last-child {
+            margin-left: 10px;
+        }
+        .active {
+            background-color: rgb(127, 255, 170);
+        }
+
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <div class="navbox">
+            <div class="left"></div>
+            <ul class="right">
+                <li><a href="./html1.html">首页</a></li>
+                <li class="xialabox">
+                    <a href="./长租服务.html">租车服务</a>
+                    <div class="xiala">
+                        <a href="./长租服务.html">长租</a>
+                        <a href="./租车服务短租.html">短租</a>
+                        <a href="./个性服务.html">个性车</a>
+                        <a href="./企业服务.html">企业租车</a>
+                    </div>
+                </li>
+                <li><a href="./gonggao.html">公告</a></li>
+                <li><a href="./zhuce-denglu.html">注册/登录</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="content">
+        <div class="carlist">
+            <a href="./fukuan.html">
+                <img src="" alt="">
+                    <p>特斯拉 MODEL 3 电动车 自动挡</p>
+            </a>
+            <span>沪A****60 4.7分</span>
+            <div class="price">5190元/月均</div>
+        </div>
+        <div class="carlist">
+            <a href="./fukuan.html">
+                <img src="" alt="">
+                    <p>特斯拉 Model Y 电动车 自动挡</p>
+            </a>
+            <span>沪A****01 5.0分</span>
+            <div class="price">6180元/月均</div>
+        </div>
+        <div class="carlist">
+            <a href="./fukuan.html">
+                <img src="" alt="">
+                    <p>奔驰 C级 1.5T 自动挡</p>
+            </a>
+            <span>沪B***77 4.0分</span>
+            <div class="price"> 6870元/月均</div>
+        </div>
+        <div class="carlist">
+            <a href="./fukuan.html">
+                <img src="" alt="">
+                    <p>奥迪 A4L 2.0T 自动挡</p>
+            </a>
+            <span> 沪D***71 5.0分</span>
+            <div class="price">4890元/月均</div>
+        </div>
+        <div class="carlist">
+            <a href="./fukuan.html">
+                <img src="" alt="">
+                    <p>阿维塔 11 电动车 自动挡</p>
+            </a>
+            <span>沪A****81 4.7分</span>
+            <div class="price">7950元/月均</div>
+        </div>
+        <div class="carlist">
+            <a href="./fukuan.html">
+                <img src="" alt="">
+                    <p>蔚来 EC6 电动车 自动挡</p>
+            </a>
+            <span>沪A****25 5.0分</span>
+            <div class="price">5730元/月均</div>
+        </div>
+        <div class="carlist">
+            <a href="./fukuan.html">
+                <img src="" alt="">
+                    <p>蔚来 EC6 电动车 自动挡</p>
+            </a>
+            <span> 沪A****77 3.0分</span>
+            <div class="price">6090元/月均</div>
+        </div>
+        <div class="carlist">
+            <a href="./fukuan.html">
+                <img src="" alt="">
+                    <p>宝马 3系 2.0T 自动挡</p>
+            </a>
+            <span>沪E***99 5.0分</span>
+            <div class="price">5610元/月均</div>
+        </div>
+        <div class="carlist">
+            <a href="./fukuan.html">
+                <img src="" alt="">
+                    <p>福特 野马 2.3T 自动挡</p>
+            </a>
+            <span> 沪E***27 4.8分</span>
+            <div class="price">  5700元/月均</div>
+        </div>
+        <div class="carlist">
+            <a href="./fukuan.html">
+                <img src="" alt="">
+                    <p>特斯拉 Model Y 电动车 自动挡</p>
+            </a>
+            <span>沪A****96 5.0分</span>
+            <div class="price">6180元/月均</div>
+        </div>
+        <div class="carlist">
+            <a href="./fukuan.html">
+                <img src="" alt="">
+                    <p>理想 ONE 1.2T 自动挡</p>
+            </a>
+            <span>沪A****15 5.0分</span>
+            <div class="price">8220元/月均</div>
+        </div>
+        <div class="carlist">
+            <a href="./fukuan.html">
+                <img src="" alt="">
+                    <p>蔚来 ES6 电动车 自动挡</p>
+            </a>
+            <span>沪A****37 5.0分</span>
+            <div class="price">7110元/月均</div>
+        </div>
+        <div class="carlist">
+            <a href="./fukuan.html">
+                <img src="" alt="">
+                    <p>特斯拉 Model 3(进口) 电动车 自动挡</p>
+            </a>
+            <span>沪A****81 5.0分</span>
+            <div class="price">4950元/月均</div>
+        </div>
+        <div class="carlist">
+            <a href="./fukuan.html">
+                <img src="" alt="">
+                    <p>宝马 Z4(进口) 2.0T 自动挡</p>
+            </a>
+            <span> 沪F***80 5.0分</span>
+            <div class="price">14610元/月均</div>
+        </div>
+        <div class="carlist">
+            <a href="./fukuan.html">
+                <img src="" alt="">
+                    <p>特斯拉 Model Y 电动车 自动挡</p>
+            </a>
+            <span>沪A****88 5.0分</span>
+            <div class="price">7800元/月均</div>
+        </div>
+        <div class="carlist">
+            <a href="./fukuan.html">
+                <img src="" alt="">
+                    <p>特斯拉 Model Y 电动车 自动挡</p>
+            </a>
+            <span> 沪A****01 5.0分</span>
+            <div class="price">7230元/月均</div>
+        </div>
+    </div>
+    <div class="footer">
+        <ul>
+            <li class="foot footstar" style="width: 92px;"><span><上一页</span></li>
+            <li class="foot foot1 active">1</li>
+            <li class="foot foot2">2</li>
+            <li class="foot footend" style="width: 92px;"><span>下一页></span></li>
+        </ul>
+    </div>
+    <script src="./js/changzu.js"></script>
+</body>
+</html>

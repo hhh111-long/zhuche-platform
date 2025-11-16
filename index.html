@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            background-image: linear-gradient(to top, #96fbc4 0%, #f9f586 100%);
+        }
+        .pic {
+            width: 100%;
+            height: 600px;
+            background-image: url(./img/a4c95fa0348c2929cb3f380a96bc0938.jpg) ;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        .nav {
+            position: fixed;
+            background-color: whitesmoke;
+            width: 100%;
+            height: 100px;
+            left: 0;
+            top: 0;
+            z-index: 99;
+        }
+        .navbox {
+            position: relative;
+            margin: 10px auto;
+            width: 70%;
+            height: 90px;
+        }
+        .left {
+            position: absolute;
+            left: 0;
+            top: 10px;
+            width: 60px;
+            height: 60px;
+            background: url(./img/ac52cc86604fe1f77724afbdedb024da.jpg) no-repeat;
+            background-size: cover;
+            background-position: 70% 50%;
+            border-radius: 50%;
+        }
+        .right {
+            position: absolute;
+            right: 0;
+            top: 10px;
+        }
+        .nav .navbox .right li {
+            display: inline-block;
+            width: 100px;
+            height: 40px;
+            text-align: center;
+            border-radius: 20px;
+            line-height: 40px;
+        }
+        .right li a{
+            text-decoration: none;
+            color: black;
+            font-size: 16px;
+        }
+        .xialabox .xiala {
+            display: none; 
+            position: absolute;
+            /* margin-top: 3px; */
+            margin-left: 7px;
+            background-color: aliceblue;
+            border-radius: 10px;
+            width: 87px;
+        }
+        .xiala a {
+            display: block;
+            border-bottom: 2px solid gray;
+            padding: 0px 16px;
+        }
+        .xiala a:hover{
+            color: aquamarine;
+        }
+        .right li:hover {
+            background-color: gold;
+        }
+        .xialabox:hover .xiala {
+            display: block;
+        }
+        .xialabox a:hover .xiala {
+            display: block;
+        }
+        .containertop {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            width: 400px;
+            margin: 0 auto;
+        }
+        p {
+            text-align: center;
+            margin-top: 10px;
+        }
+        h2 {
+            text-align: center;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            font-size: 32px;
+            line-height: 48px;
+        }
+        .topgong {
+            width: 100px;
+            height: 40px;
+            border-radius: 20px;
+            background-color: gold;
+            text-align: center;
+            line-height: 40px;
+        }
+        .topgong:hover {
+            text-decoration: underline;
+            text-decoration-color: greenyellow;
+            text-decoration-thickness: 4px;
+            cursor: pointer;
+        }
+        .containerbottom {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            width: 1050px;
+            margin: 10px auto;
+        }
+        .cartype {
+            display: block;
+            width: 330px;
+            height: 328px;
+            margin-bottom: 10px;
+            box-sizing: border-box;
+            background-color: #fff;
+            border-radius: 10px;
+            padding: 20px;
+            text-decoration: none;
+            color: black;
+            overflow: hidden;
+        }
+        img {
+            transition: all .6s;
+            overflow: hidden;
+        }
+        .cartype:hover img {
+            transform: scale(1.1);
+        }
+        .title {
+            display: flex;
+            justify-content: space-between;
+            color: red;
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .name {
+            color: black;
+        }
+        .hotcontent {
+            display: flex;
+            justify-content: space-around;
+            width: 900px;
+            flex-wrap: wrap;
+            margin: 10px auto;
+        }
+        .hot img {
+            width: 157px;
+            height: 157px;
+            border-radius: 50%;
+            overflow: hidden;
+        }
+        .hot {
+            position: relative;
+        }
+        .hot:hover img {
+            transform: scale(1.1);
+        }
+        .hot h2 {
+            position: absolute;
+            bottom: 10px;
+            font-size: 16px;
+            line-height: 20px;
+            left: 46px;
+            color: #fff;
+        }
+        .container1{
+            margin: 0 auto;
+            width: 1024px;
+            height: 660px;
+        }
+        .company-rent-header {
+            display: flex;
+            justify-content: space-around;
+            margin: 10px auto;
+        }
+        .company-rent-header li {
+            list-style-type: none;
+            background-repeat: no-repeat;
+            background-size: 50px auto;
+            background-position-x: center;
+            width: 140px;
+            height: 160px;
+            text-align: center;
+            padding: 10px
+        }
+        .company-rent-header li:nth-child(1) {
+            background-image: url(./img/下载.gif);
+        }
+        .company-rent-header li:nth-child(2) {
+            background-image: url(./img/下载\ \(1\).gif);
+        }
+        .company-rent-header li:nth-child(3) {
+            background-image: url(./img/下载\ \(2\).gif);
+        }
+        .company-rent-header li:nth-child(4) {
+            background-image: url(./img/下载\ \(3\).gif);
+        }
+        .company-rent-header li:nth-child(5) {
+            background-image: url(./img/下载\ \(4\).gif);
+        }
+        .inform {
+            width: 100%;
+            height: 500px;
+        }
+        h5 {
+            text-align: center;
+        }
+        .inform input,select {
+            display: block;
+            width: 600px;
+            height: 60px;
+            background-color: rgb(255, 255, 255,.5);
+            border-radius: 6px;
+            margin: 10px auto;
+            font-size: 16px;
+            font-family: "宋体";
+        }
+        button {
+                    cursor: pointer;
+                    display: block;
+                    width: 264px;
+                    height: 60px;
+                    margin: 0 auto;
+                    background-color: #00bc6a;
+                    font-size: 16px;
+                    color: #fff;
+                    font-size: 20px;
+                    font-family: "黑体";
+                    transition: all .3s;
+        }
+        button:hover {
+            transform: scale(1.1);
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="pic"></div>
+        <div class="nav">
+            <div class="navbox">
+                <div class="left"></div>
+                <ul class="right">
+                    <li><a href="./html1.html">首页</a></li>
+                    <li class="xialabox">
+                        <a href="./长租服务.html">租车服务</a>
+                        <div class="xiala">
+                            <a href="./长租服务.html">长租</a>
+                            <a href="./租车服务短租.html">短租</a>
+                            <a href="./个性服务.html">个性车</a>
+                            <a href="./企业服务.html">企业租车</a>
+                        </div>
+                    </li>
+                    <li><a href="./gonggao.html">公告</a></li>
+                    <li><a href="./zhuce-denglu.html">注册/登录</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <hr  size="4" color="green" style="width: 16px; margin: 12px auto;">
+    <p>你想要的车型应有尽有，满足你的个性需求</p>
+    <h2>租车服务</h2>
+    <div class="container">
+        <div class="containertop">
+            <div class="top1 topgong">日租</div>
+            <div class="top2 topgong">月租</div>
+            <div class="top3 topgong">企业租车</div>
+        </div>
+        <div class="containerbottom1">
+            <div class="containerbottom">
+                <a href="./租车服务短租.html" class="cartype1 cartype">
+                    <div class="title">
+                        <div class="name">经济型</div>
+                        <div class="price">188/日</div>
+                    </div>
+                    <img src="./img/jjx.jpg" alt="经济型" width="284px" height="156px">
+                    <p>推荐车型：大众、丰田、本田</p>
+                </a>
+                <a href="./租车服务短租.html" class="cartype2 cartype">
+                    <div class="title">
+                        <div class="name">舒适型</div>
+                        <div class="price">188/日</div>
+                    </div>
+                    <img src="./img/ssx.jpg" alt="舒适型" width="284px" height="156px">
+                    <p>推荐车型：大众、丰田、本田</p>
+                </a>
+                <a href="./租车服务短租.html" class="cartype3 cartype">
+                    <div class="title">
+                        <div class="name">SUV</div>
+                        <div class="price">188/日</div>
+                    </div>
+                    <img src="./img/suv.jpg" alt="suv" width="284px" height="156px">
+                    <p>推荐车型：大众、丰田、本田</p>
+                </a>
+                <a href="./租车服务短租.html" class="cartype4 cartype">
+                    <div class="title">
+                        <div class="name">商务型</div>
+                        <div class="price">200/日</div>
+                    </div>
+                    <img src="./img/swx.jpg" alt="商务型" width="284px" height="156px">
+                    <p>推荐车型：大众、丰田、本田</p>
+                </a>
+                <a href="./租车服务短租.html" class="cartype5 cartype">
+                    <div class="title">
+                        <div class="name">行政型</div>
+                        <div class="price">190/日</div>
+                    </div>
+                    <img src="./img/xzx.jpg" alt="行政型" width="284px" height="156px">
+                    <p>推荐车型：大众、丰田、本田</p>
+                </a>
+                <a href="./租车服务短租.html" class="cartype6 cartype">
+                    <div class="title">
+                        <div class="name">豪华型</div>
+                        <div class="price">250/日</div>
+                    </div>
+                    <img src="./img/hhx.jpg" alt="豪华型" width="284px" height="156px">
+                    <p>推荐车型：奔驰C级、宝马3系、奥迪A4L</p>
+                </a>
+            </div>
+        </div>
+        <div class="containerbottom2" style="display: none;">
+            <div class="containerbottom">
+                <a href="./长租服务.html" class="cartype1 cartype">
+                    <div class="title">
+                        <div class="name">经济型</div>
+                        <div class="price">188/日</div>
+                    </div>
+                    <img src="./img/jjx (1).jpg" alt="经济型" width="284px" height="156px">
+                    <p>推荐车型：大众、丰田、本田</p>
+                </a>
+                <a href="./长租服务.html" class="cartype2 cartype">
+                    <div class="title">
+                        <div class="name">舒适型</div>
+                        <div class="price">188/日</div>
+                    </div>
+                    <img src="./img/ssx (1).jpg" alt="舒适型" width="284px" height="156px">
+                    <p>推荐车型：大众、丰田、本田</p>
+                </a>
+                <a href="./长租服务.html" class="cartype3 cartype">
+                    <div class="title">
+                        <div class="name">SUV</div>
+                        <div class="price">188/日</div>
+                    </div>
+                    <img src="./img/suv (1).jpg" alt="suv" width="284px" height="156px">
+                    <p>推荐车型：大众、丰田、本田</p>
+                </a>
+                <a href="./长租服务.html" class="cartype4 cartype">
+                    <div class="title">
+                        <div class="name">商务型</div>
+                        <div class="price">200/日</div>
+                    </div>
+                    <img src="./img/swx (1).jpg" alt="商务型" width="284px" height="156px">
+                    <p>推荐车型：大众、丰田、本田</p>
+                </a>
+                <a href="./长租服务.html" class="cartype5 cartype">
+                    <div class="title">
+                        <div class="name">行政型</div>
+                        <div class="price">190/日</div>
+                    </div>
+                    <img src="./img/xzx (1).jpg" alt="行政型" width="284px" height="156px">
+                    <p>推荐车型：大众、丰田、本田</p>
+                </a>
+                <a href="./长租服务.html" class="cartype6 cartype">
+                    <div class="title">
+                        <div class="name">豪华型</div>
+                        <div class="price">250/日</div>
+                    </div>
+                    <img src="./img/hhx (1).jpg" alt="豪华型" width="284px" height="156px">
+                    <p>推荐车型：奔驰C级、宝马3系、奥迪A4L</p>
+                </a>
+            </div>
+        </div>
+        <div class="container1" style="display: none;">
+                <ul class="company-rent-header">
+                    <li>
+                        <h2>管家服务</h2>
+                        <p>全国3000+车管家<br>行政级服务标准</p>
+                    </li>
+                    <li>
+                        <h2>牌照资源</h2>
+                        <p>限牌城市<br>丰富的牌照储备</p>
+                    </li>
+                    <li>
+                        <h2>优质车源</h2>
+                        <p>绿色共享优势<br>价格低于市场10%以上</p>
+                    </li>
+                    <li>
+                        <h2>定制方案</h2>
+                        <p>时租/日租/月租/年租<br>用车场景全覆盖</p>
+                    </li>
+                    <li>
+                        <h2>高效管理</h2>
+                        <p>“企业云”后台<br>精准调度，集中管理</p>
+                    </li>
+                </ul>
+            <div class="box2">
+                <h2>你想租什么类型的车呢</h2>
+                <hr  size="4" color="green" style="width: 16px; margin: 12px auto;">
+                <h5>请留下联系方式，我们会尽快联系您，提供专人管家服务</h5>
+                <div class="inform">
+                    <input type="text" name="" id="" placeholder="姓名">
+                    <input type="text" name="" id="" placeholder="号码">
+                    <input type="text" name="" id="" placeholder="用车城市">
+                    <select name="" id="">
+                        <option value="">经济型</option>
+                        <option value="">舒适性</option>
+                        <option value="">SUV</option>
+                        <option value="">MPV</option>
+                        <option value="">豪华型</option>
+                    </select>
+                    <button>提交申请</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <h2 >热门品牌</h2>
+    <div class="hotcontent">
+        <a href="" class="hotbrand1 hot">
+            <img src="./img/a4c95fa0348c2929cb3f380a96bc0938.jpg" alt="" >
+            <h2>保时捷</h2>
+        </a>
+        <a href="" class="hotbrand2 hot">
+            <img src="./img/ad.jpg" alt="">
+            <h2>奥迪</h2>
+        </a>
+        <a href="" class="hotbrand3 hot">
+            <img src="./img/benchi.jpg" alt="">
+            <h2>奔驰</h2>
+        </a>
+        <a href="" class="hotbrand4 hot">
+            <img src="./img/bentian.jpg" alt="">
+            <h2>本田</h2>
+        </a>
+        <a href="" class="hotbrand5 hot">
+            <img src="./img/bm.jpg" alt="">
+            <h2>宝马</h2>
+        </a>
+        <a href="" class="hotbrand6 hot">
+            <img src="./img/hongqi.jpg" alt="">
+            <h2>红旗</h2>
+        </a>
+        <a href="" class="hotbrand7 hot">
+            <img src="./img/tesila.jpg" alt="">
+            <h2>特斯拉</h2>
+        </a>
+        <a href="" class="hotbrand8 hot">
+            <img src="./img/R-C.jpg" alt="">
+            <h2>雷克萨斯</h2>
+        </a>
+        <a href="" class="hotbrand9 hot">
+            <img src="./img/kdlk.jpg" alt="">
+            <h2>凯迪拉克</h2>
+        </a>
+        <a href="" class="hotbrand10 hot">
+            <img src="./img/dz.jpg" alt="">
+            <h2>大众</h2>
+        </a>
+        <p style="font-size: 16px;font-family: 宋体;">更多车型等你来挑选</p>
+    </div>
+    <hr  size="4" color="green" style="width: 16px; margin: 12px auto;">
+    <script src="./js/html1.js"></script>
+
+</body>
+</html>
+
+
+

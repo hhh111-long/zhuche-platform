@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./CSS/header.css">
+    <style>
+        body {
+            background-image: linear-gradient(to right, #ffecd2 0%, #fcb69f 100%);
+        }
+        .contain {
+            margin-top: 111px;
+        }
+        .head {
+            width: 700px;
+            display: flex;
+            position: relative;
+            margin-bottom: 30px;
+        }
+        .head button {
+            width: 70px;
+            height: 50px;
+            border-radius: 6px;
+            border: none;
+            color: #fff;
+            font-size: 22px;
+            background-image: linear-gradient(120deg, #84fab0 0%, #8fd3f4 100%);
+        }
+        .head img {
+            width: 50px;
+            height: 50px;
+            border-radius: 25px;
+            margin-right: 10px;
+        }
+        .head span {
+            position: absolute;
+            right: 110px;
+            top:55px;
+        }
+        textarea {
+            width: 508px;
+            height: 50px;
+            margin-right: 10px;
+            border-radius: 6px;
+        }
+        .use {
+            position: relative;
+            width: 668px;
+            height: 134px;
+        }
+        .use img {
+            width: 40px;
+            height: 40px;
+            border-radius: 20px;
+            position: absolute;
+            top: 10px;
+            left: 10px;
+        }
+        .use span {
+            position: absolute;
+            top: 25px;
+            left: 80px;
+        }
+        .use p {
+            position: absolute;
+            left: 10px;
+            top: 50px;
+            text-overflow: ellipsis;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="nav">
+        <div class="navbox">
+            <div class="left"></div>
+            <ul class="right">
+                <li><a href="./html1.html">首页</a></li>
+                <li class="xialabox">
+                    <a href="./长租服务.html">租车服务</a>
+                    <div class="xiala">
+                        <a href="./长租服务.html">长租</a>
+                        <a href="./租车服务短租.html">短租</a>
+                        <a href="./个性服务.html">个性车</a>
+                        <a href="./企业服务.html">企业租车</a>
+                    </div>
+                </li>
+                <li><a href="./gonggao.html">公告</a></li>
+                <li><a href="./zhuce-denglu.html">注册/登录</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="contain">
+        <h1 style="text-align: center;">评论大典</h2>
+        <h2>请大家畅所欲言</h2>
+        <p>我们将持续改进，满足你的个性服务</p>
+       <div class="head">
+        <img src="./img/v2-4498189d705cce821348cad4d6031859_r.jpg" alt="">
+        <textarea name="" id="pinglu" cols="30" rows="10" maxlength="100" placeholder="宫廷玉液酒，评论走一走"></textarea>
+        <span class="number"></span>
+        <button>发布</button>
+       </div>
+        <div class="dis">
+
+        </div>
+    </div>
+    <script src="./js/gonggao.js"></script>
+</body>
+</html>
